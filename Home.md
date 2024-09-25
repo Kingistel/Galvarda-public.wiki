@@ -4,4 +4,4 @@
 
 [О БД и отличиях от стандартной базы Flibusta](https://github.com/Kingistel/Galvarda-public/wiki/%D0%91%D0%94)
 
-О config.ini и константе MainConfigFile в коде
+[О config.ini и константе MainConfigFile в коде](https://github.com/Kingistel/Galvarda-public/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-galvarda%E2%80%90public)
